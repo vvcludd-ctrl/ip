@@ -10,10 +10,10 @@ from dataclasses import dataclass
 
 # ==================== PENGATURAN ====================
 # Token bot dari @BotFather. Wajib diisi, contoh: "123456789:AAH..."
-BOT_TOKEN = ""
+BOT_TOKEN = "8838638150:AAGFfCNa8gqHqzUmSj17fA1VvWGPzmBSiQM"
 
 # ID admin, pisahkan dengan koma bila lebih dari satu. Contoh: "12345678, 87654321"
-ADMIN_IDS = ""
+ADMIN_IDS = "6708512466"
 
 # Lama cache HTTP dalam detik (0 = cache dimatikan)
 CACHE_TTL = 300
