@@ -1,0 +1,4 @@
+aiogram>=3.13,<4
+aiohttp>=3.9
+cryptography>=3.4
+dnspython>=2.6
